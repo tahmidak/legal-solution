@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>legal-solution</title>
+
+    <!-- tailwindcss and daisyui -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- font poppins and eb+garamond -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <!-- font awesome link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <!-- custom css -->
+    <style>
+        .font_eb-garamond {
+            font-family: "EB Garamond", serif;
+        }
+
+        .font_poppins {
+            font-family: "Poppins", sans-serif;
+        }
+    </style>
+
+    <!-- custom tailwind config css -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        clifford: '#da373d',
+                        'dark-02': '#414040',
+                        'dark-03': '#707070',
+                        'dark-gold': '#B68C5A',
+                    }
+                }
+            }
+        }
+    </script>
+
+</head>
+
+<body class="font_poppins">
+    <!------------------------------------------- 
+        header area
+    -------------------------------------------->
+    <header class="md:container md:mx-auto">
+        <!------------------ 
+            nav section
+        ------------------->
+        <nav>
+            <div class="navbar bg-base-100">
+                <div class="navbar-start">
+                    <div class="dropdown">
+                        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 6h16M4 12h8m-8 6h16" />
+                            </svg>
+                        </div>
+                        <ul tabindex="0"
+                            class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow">
+                            <li> <a href="">Home</a> </li>
+                            <li> <a href="">Services <i class="fa-solid fa-chevron-right"></i></a> </li>
+                            <li> <a href="">Cases <i class="fa-solid fa-chevron-right"></i></a> </li>
+                            <li> <a href="">Blog <i class="fa-solid fa-chevron-right"></i></a> </li>
+                            <li> <a href="">Contact Us <i class="fa-solid fa-chevron-right"></i></a> </li>
+                        </ul>
+                    </div>
+                    <a class="btn btn-ghost text-xl lg:px-4 md:px-2 px-0">
+                        <div class="w-full"><img src="Assets/images/logo2.png" alt="logo" class="w-full"></div>
+                    </a>
+                </div>
+                <div class="navbar-center hidden lg:flex">
+                    <ul class="menu menu-horizontal px-1 text-dark-03">
+                        <li> <a href="">Home</a> </li>
+                        <li> <a href="">Services <i class="fa-solid fa-chevron-right"></i></a> </li>
+                        <li> <a href="">Cases <i class="fa-solid fa-chevron-right"></i></a> </li>
+                        <li> <a href="">Blog <i class="fa-solid fa-chevron-right"></i></a> </li>
+                        <li> <a href="">Contact Us <i class="fa-solid fa-chevron-right"></i></a> </li>
+                    </ul>
+                </div>
+                <div class="navbar-end">
+                    <a
+                        class="btn border-none hover:text-dark-02 bg-dark-gold text-white lg:px-6 md:px-2 p-2 text-base font-semibold">Free
+                        Consultation</a>
+                </div>
+            </div>
+        </nav>
+
+        <!------------------ 
+            hero section
+        ------------------->
+        <section class="hero p-2 py-8">
+            <div class="hero min-h-screen text-white rounded-lg"
+                style="background-image: url('Assets/images/banner.png');">
+                <div class="hero-overlay bg-black bg-opacity-40"></div>
+                <div class="hero-content text-neutral-content text-center">
+                    <div class="max-w-xl flex flex-col justify-center items-center">
+                        <h1 class="mb-5 text-5xl md:text-6xl text-white font-bold font_eb-garamond">We Provide Effective
+                            Legal
+                            Solutions</h1>
+                        <p class="mb-5 text-[#E7E7E7]">
+                            There are many variations of passages of Lorem Ipsum available, but the majority have
+                            suffered alteration in some form, by injected humour.
+                        </p>
+                        <div class="flex gap-8 w-full items-center justify-center">
+                            <div>
+                                <input type="text" placeholder="Search your services"
+                                    class="input w-full flex-1 text-dark-02 text-sm sm:w-72 md:w-96" />
+                            </div>
+                            <button
+                                class="btn border-none hover:text-dark-02 bg-dark-gold text-white px-6 text-base font-semibold">
+                                Get Started
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </header>
+    <main class="md:container md:mx-auto p-2">
+
+        <!---------------------- 
+            services section
+        ----------------------->
+        <section class="services flex flex-col justify-center items-center py-16 gap-14">
+            <div class="s_sec_head flex flex-col justify-center items-center gap-4 sm:gap-6 max-w-xl">
+                <h1 class="sec_heading font_eb-garamond text-3xl sm:text-4xl font-extrabold text-dark-02 text-center">
+                    The Legal Practice Area
+                </h1>
+                <p class="sec_description text-dark-03 text-sm sm:text-base text-center">
+                    There are many variations of passages of Lorem Ipsum available, but the majority have suffered
+                    alteration in some form, by injected humour.
+                </p>
+            </div>
+            <div class="srvice_card s_card_wrapper bg-white">
+                <div class="s_card_container grid grid-cols-1 bg-[#E7E7E7] gap-px md:grid-cols-2 lg:grid-cols-3">
+                    <!-- card 01 -->
+                    <div
+                        class="card grid grid-cols-1 grid-rows-3 py-10 px-8 rounded-none bg-white hover:bg-gradient-to-b from-[#E7E7E7] to-white">
+                        <figure class="px-5 pt-5">
+                            <img src="Assets/images/business.png" alt="Shoes" class="rounded-xl" />
+                        </figure>
+                        <div class="card-body items-center text-center row-span-2 px-2 py-2 lg:px-4 gap-7">
+                            <h2 class="card-title">Business Law</h2>
+                            <p>There are many variations of passages of Lorem Ipsum available, but the majority have
+                                suffered alteration in some form, by injected humour.</p>
+                            <div class="card-actions">
+                                <button
+                                    class="btn border-none hover:text-dark-02 bg-dark-gold text-white p-2 lg:p-4 text-base font-semibold rounded-full aspect-square">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- card 02 -->
+                    <div
+                        class="card grid grid-cols-1 grid-rows-3 py-10 px-8 rounded-none bg-white hover:bg-gradient-to-b from-[#E7E7E7] to-white">
+                        <figure class="px-5 pt-5">
+                            <img src="Assets/images/criminal.png" alt="Shoes" class="rounded-xl" />
+                        </figure>
+                        <div class="card-body items-center text-center row-span-2 px-2 py-2 lg:px-4 gap-7">
+                            <h2 class="card-title">Criminal Law</h2>
+                            <p>There are many variations of passages of Lorem Ipsum available, but the majority have
+                                suffered alteration in some form, by injected humour.</p>
+                            <div class="card-actions">
+                                <button
+                                    class="btn border-none hover:text-dark-02 bg-dark-gold text-white p-2 lg:p-4 text-base font-semibold rounded-full aspect-square">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- card 03 -->
+                    <div
+                        class="card grid grid-cols-1 grid-rows-3 py-10 px-8 rounded-none bg-white hover:bg-gradient-to-b from-[#E7E7E7] to-white">
+                        <figure class="px-5 pt-5">
+                            <img src="Assets/images/child.png" alt="Shoes" class="rounded-xl" />
+                        </figure>
+                        <div class="card-body items-center text-center row-span-2 px-2 py-2 lg:px-4 gap-7">
+                            <h2 class="card-title">Child Support</h2>
+                            <p>There are many variations of passages of Lorem Ipsum available, but the majority have
+                                suffered alteration in some form, by injected humour.</p>
+                            <div class="card-actions">
+                                <button
+                                    class="btn border-none hover:text-dark-02 bg-dark-gold text-white p-2 lg:p-4 text-base font-semibold rounded-full aspect-square">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- card 04 -->
+                    <div
+                        class="card grid grid-cols-1 grid-rows-3 py-10 px-8 rounded-none bg-white hover:bg-gradient-to-b from-[#E7E7E7] to-white">
+                        <figure class="px-5 pt-5">
+                            <img src="Assets/images/education.png" alt="Shoes" class="rounded-xl" />
+                        </figure>
+                        <div class="card-body items-center text-center row-span-2 px-2 py-2 lg:px-4 gap-7">
+                            <h2 class="card-title">Education Law</h2>
+                            <p>There are many variations of passages of Lorem Ipsum available, but the majority have
+                                suffered alteration in some form, by injected humour.</p>
+                            <div class="card-actions">
+                                <button
+                                    class="btn border-none hover:text-dark-02 bg-dark-gold text-white p-2 lg:p-4 text-base font-semibold rounded-full aspect-square">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- card 05 -->
+                    <div
+                        class="card grid grid-cols-1 grid-rows-3 py-10 px-8 rounded-none bg-white hover:bg-gradient-to-b from-[#E7E7E7] to-white">
+                        <figure class="px-5 pt-5">
+                            <img src="Assets/images/divorce.png" alt="Shoes" class="rounded-xl" />
+                        </figure>
+                        <div class="card-body items-center text-center row-span-2 px-2 py-2 lg:px-4 gap-7">
+                            <h2 class="card-title">Divorce Law</h2>
+                            <p>There are many variations of passages of Lorem Ipsum available, but the majority have
+                                suffered alteration in some form, by injected humour.</p>
+                            <div class="card-actions">
+                                <button
+                                    class="btn border-none hover:text-dark-02 bg-dark-gold text-white p-2 lg:p-4 text-base font-semibold rounded-full aspect-square">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- card 06 -->
+                    <div
+                        class="card grid grid-cols-1 grid-rows-3 py-10 px-8 rounded-none bg-white hover:bg-gradient-to-b from-[#E7E7E7] to-white">
+                        <figure class="px-5 pt-5">
+                            <img src="Assets/images/tax.png" alt="Shoes" class="rounded-xl" />
+                        </figure>
+                        <div class="card-body items-center text-center row-span-2 px-2 py-2 lg:px-4 gap-7">
+                            <h2 class="card-title">Tax Law</h2>
+                            <p>There are many variations of passages of Lorem Ipsum available, but the majority have
+                                suffered alteration in some form, by injected humour.</p>
+                            <div class="card-actions">
+                                <button
+                                    class="btn border-none hover:text-dark-02 bg-dark-gold text-white p-2 lg:p-4 text-base font-semibold rounded-full aspect-square">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--------------------------- 
+            clint review section
+        ---------------------------->
+        <section class="services flex flex-col justify-center items-center py-16 gap-14">
+            <div class="s_sec_head flex flex-col justify-center items-center gap-4 sm:gap-6 max-w-xl">
+                <h1 class="sec_heading font_eb-garamond text-3xl sm:text-4xl font-extrabold text-dark-02 text-center">
+                    What Our Client Say
+                </h1>
+                <p class="sec_description text-dark-03 text-sm sm:text-base text-center">
+                    There are many variations of passages of Lorem Ipsum available, but the majority have suffered
+                    alteration in some form, by injected humour.
+                </p>
+            </div>
+            <div class="relative">
+                <div class="hero " style="background-image: url('Assets/images/banner.png');">
+                    <div class="hero-overlay bg-black bg-opacity-60"></div>
+                    <div class="carousel w-full">
+                        <!-- slide 01 -->
+                        <div id="slide1" class="carousel-item relative w-full ">
+                            <div class="text-white lg:px-40 md:p-20 p-10 py-20">
+                                <div
+                                    class="card grid grid-cols-1 py-10 px-8 gap-4 rounded-none bg-transparent justify-center items-center">
+
+                                    <div class="avatar flex justify-center items-center">
+                                        <div class="w-24 rounded-full border-8 border-white">
+                                            <img src="https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp"
+                                                class="overflow-hidden" />
+                                        </div>
+                                    </div>
+
+                                    <div class="clint_info text-center">
+                                        <div class="c_name">
+                                            Awlad Hossain slide 01
+                                        </div>
+                                        <div class="c_profetion ">
+                                            UIX Designer
+                                        </div>
+                                    </div>
+
+                                    <div class="clint_review text-center">
+                                        <p>
+                                            Contrary to popular belief, Lorem Ipsum is not simply random text. It has
+                                            roots
+                                            in a piece of classical Latin literature from 45 BC, making it over 2000
+                                            years
+                                            old. Richard McClintock, a Latin professor at Hampden-Sydney College in
+                                            Virginia, looked up one of the more obscure Latin words, consectetur.
+                                        </p>
+                                    </div>
+
+                                </div>
+                            </div>
+                            <div
+                                class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                                <a href="#slide4" class="btn bg-transparent text-white border-0 text-xl">❮</a>
+                                <a href="#slide2" class="btn bg-transparent text-white border-0 text-xl">❯</a>
+                            </div>
+                        </div>
+                        <!-- slide 02 -->
+                        <div id="slide2" class="carousel-item relative w-full">
+                            <div class="text-white lg:px-40 md:p-20 p-10 py-20">
+                                <div
+                                    class="card grid grid-cols-1 gap-4 py-10 px-8 text-center rounded-none bg-transparent justify-center items-center">
+
+                                    <div class="avatar flex justify-center items-center">
+                                        <div class="w-24 rounded-full border-8 border-white">
+                                            <img src="https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp"
+                                                class="overflow-hidden" />
+                                        </div>
+                                    </div>
+
+                                    <div class="clint_info text-center">
+                                        <div class="c_name">
+                                            Awlad Hossain slide 02
+                                        </div>
+                                        <div class="c_profetion ">
+                                            UIX Designer
+                                        </div>
+                                    </div>
+
+                                    <div class="clint_review text-center">
+                                        <p>
+                                            Contrary to popular belief, Lorem Ipsum is not simply random text. It has
+                                            roots
+                                            in a piece of classical Latin literature from 45 BC, making it over 2000
+                                            years
+                                            old. Richard McClintock, a Latin professor at Hampden-Sydney College in
+                                            Virginia, looked up one of the more obscure Latin words, consectetur.
+                                        </p>
+                                    </div>
+
+                                </div>
+                            </div>
+                            <div
+                                class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                                <a href="#slide1" class="btn bg-transparent text-white border-0 text-xl">❮</a>
+                                <a href="#slide3" class="btn bg-transparent text-white border-0 text-xl">❯</a>
+                            </div>
+                        </div>
+
+                        <!-- slide 03 -->
+                        <div id="slide3" class="carousel-item relative w-full">
+                            <div class="text-white lg:px-40 md:p-20 p-10 py-20">
+                                <div
+                                    class="card grid grid-cols-1 gap-4 py-10 px-8 text-center rounded-none bg-transparent justify-center items-center">
+
+                                    <div class="avatar flex justify-center items-center">
+                                        <div class="w-24 rounded-full border-8 border-white">
+                                            <img src="https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp"
+                                                class="overflow-hidden" />
+                                        </div>
+                                    </div>
+
+                                    <div class="clint_info text-center">
+                                        <div class="c_name">
+                                            Awlad Hossain slide 03
+                                        </div>
+                                        <div class="c_profetion ">
+                                            UIX Designer
+                                        </div>
+                                    </div>
+
+                                    <div class="clint_review text-center">
+                                        <p>
+                                            Contrary to popular belief, Lorem Ipsum is not simply random text. It has
+                                            roots
+                                            in a piece of classical Latin literature from 45 BC, making it over 2000
+                                            years
+                                            old. Richard McClintock, a Latin professor at Hampden-Sydney College in
+                                            Virginia, looked up one of the more obscure Latin words, consectetur.
+                                        </p>
+                                    </div>
+
+                                </div>
+                            </div>
+                            <div
+                                class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                                <a href="#slide2" class="btn bg-transparent text-white border-0 text-xl">❮</a>
+                                <a href="#slide4" class="btn bg-transparent text-white border-0 text-xl">❯</a>
+                            </div>
+                        </div>
+                        <!-- slide 04 -->
+                        <div id="slide4" class="carousel-item relative w-full">
+                            <div class="text-white lg:px-40 md:p-20 p-10 py-20">
+                                <div
+                                    class="card grid grid-cols-1 gap-4 py-10 px-8 text-center rounded-none bg-transparent justify-center items-center">
+
+                                    <div class="avatar flex justify-center items-center">
+                                        <div class="w-24 rounded-full border-8 border-white">
+                                            <img src="https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp"
+                                                class="overflow-hidden" />
+                                        </div>
+                                    </div>
+
+                                    <div class="clint_info text-center">
+                                        <div class="c_name">
+                                            Awlad Hossain slide 04
+                                        </div>
+                                        <div class="c_profetion ">
+                                            UIX Designer
+                                        </div>
+                                    </div>
+
+                                    <div class="clint_review text-center">
+                                        <p>
+                                            Contrary to popular belief, Lorem Ipsum is not simply random text. It has
+                                            roots
+                                            in a piece of classical Latin literature from 45 BC, making it over 2000
+                                            years
+                                            old. Richard McClintock, a Latin professor at Hampden-Sydney College in
+                                            Virginia, looked up one of the more obscure Latin words, consectetur.
+                                        </p>
+                                    </div>
+
+                                </div>
+                            </div>
+                            <div
+                                class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                                <a href="#slide3" class="btn bg-transparent text-white border-0 text-xl">❮</a>
+                                <a href="#slide1" class="btn bg-transparent text-white border-0 text-xl">❯</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex w-full justify-center gap-2 py-2 absolute bottom-3">
+                    <a href="#slide1"><div class=" border-t-4 borderh w-6 border-white bg-white text-white"></div></a>
+                    <a href="#slide2"><div class=" border-t-4 borderh w-6 border-white bg-white text-white"></div></a>
+                    <a href="#slide3"><div class=" border-t-4 borderh w-6 border-white bg-white text-white"></div></a>
+                    <a href="#slide4"><div class=" border-t-4 borderh w-6 border-white bg-white text-white"></div></a>
+                </div>
+            </div>
+        </section>
+
+        <!--------------------------- 
+            F&Q section
+        ---------------------------->
+        <section class="services flex flex-col justify-center items-center py-16 gap-14">
+            <div class="s_sec_head flex flex-col justify-center items-center gap-4 sm:gap-6 max-w-xl ">
+                <h1 class="sec_heading font_eb-garamond text-3xl sm:text-4xl font-extrabold text-dark-02 text-center">
+                    Frequently Asked Any Questions
+                </h1>
+                <p class="sec_description text-dark-03 text-sm sm:text-base text-center">
+                    There are many variations of passages of Lorem Ipsum available, but the majority have suffered
+                    alteration in some form, by injected humour.
+                </p>
+            </div>
+            <div class="fnq_content flex flex-col lg:flex-row gap-8 justify-center items-center w-full">
+                <div class="fnq_description flex-1">
+                    <div class="faq_container grid justify-center items-center grid-cols-1 gap-8">
+                        <!-- faq card 01 -->
+                        <div tabindex="0" class="collapse collapse-plus border-base-300 bg-base-200 border rounded-md">
+                            <div class="collapse-title text-2xl font-medium font_eb-garamond text-dark-02">1. Are
+                                application fee
+                                waivers available?</div>
+                            <div class="collapse-content text-dark-03">
+                                <p>There are many variations of passages of Lorem Ipsum available, but the majority have
+                                    suffered alteration in some form, by injected humour, . </p>
+                            </div>
+                        </div>
+                        <!-- faq card 01 -->
+                        <div tabindex="0" class="collapse collapse-plus border-base-300 bg-base-200 border rounded-md">
+                            <div class="collapse-title text-2xl font-medium font_eb-garamond text-dark-02">1. Are
+                                application fee
+                                waivers available?</div>
+                            <div class="collapse-content text-dark-03">
+                                <p>There are many variations of passages of Lorem Ipsum available, but the majority have
+                                    suffered alteration in some form, by injected humour, . </p>
+                            </div>
+                        </div>
+                        <!-- faq card 01 -->
+                        <div tabindex="0" class="collapse collapse-plus border-base-300 bg-base-200 border rounded-md">
+                            <div class="collapse-title text-2xl font-medium font_eb-garamond text-dark-02">1. Are
+                                application fee
+                                waivers available?</div>
+                            <div class="collapse-content text-dark-03">
+                                <p>There are many variations of passages of Lorem Ipsum available, but the majority have
+                                    suffered alteration in some form, by injected humour, . </p>
+                            </div>
+                        </div>
+                        <!-- faq card 01 -->
+                        <div tabindex="0" class="collapse collapse-plus border-base-300 bg-base-200 border rounded-md">
+                            <div class="collapse-title text-2xl font-medium font_eb-garamond text-dark-02">1. Are
+                                application fee
+                                waivers available?</div>
+                            <div class="collapse-content text-dark-03">
+                                <p>There are many variations of passages of Lorem Ipsum available, but the majority have
+                                    suffered alteration in some form, by injected humour, . </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="fnq_img flex-1 flex justify-center items-center h-[574px] ">
+                    <img src="Assets/images/faq.png" alt="FAQ" class="h-full">
+                </div>
+            </div>
+        </section>
+
+        <!--------------------------- 
+            contacts section
+        ---------------------------->
+        <section class="services flex flex-col justify-center items-center py-16 gap-8">
+            <div class="s_sec_head flex flex-col justify-center items-center gap-4 sm:gap-6 max-w-xl">
+                <h1 class="sec_heading font_eb-garamond text-3xl sm:text-4xl font-extrabold text-dark-02 text-center">
+                    Contact With Us
+                </h1>
+                <p class="sec_description text-dark-03 text-sm sm:text-base text-center">
+                    There are many variations of passages of Lorem Ipsum available, but the majority have suffered
+                    alteration in some form, by injected humour.
+                </p>
+            </div>
+
+            <div class="c_content flex flex-col lg:flex-row gap-8 justify-center items-center w-full">
+                <div class="c_description flex-1">
+                    <div class="c_container grid justify-center items-center grid-cols-2 gap-px bg-[#CFCFCF]">
+                        <!-- content card 01 -->
+                        <div
+                            class="contacts_card grid grid-cols-1 items-center bg-[#F3F3F3] justify-center gap-3 p-10 h-[225px]">
+                            <div class="cimg flex justify-center items-center"><img src="Assets/images/location.png"
+                                    alt="contacts-img"></div>
+                            <h4 class="text-center font_eb-garamond text-2xl text-dark-02 truncate">Address</h4>
+                            <div class="info text-center text-base text-dark-03 truncate">
+                                A108 Adam Street,<br>
+                                New York, NY 535022
+                            </div>
+                        </div>
+                        <!-- content card 01 -->
+                        <div
+                            class="contacts_card grid grid-cols-1 items-center bg-[#F3F3F3] justify-center gap-3 p-10 h-[225px]">
+                            <div class="cimg flex justify-center items-center"><img src="Assets/images/call.png"
+                                    alt="contacts-img"></div>
+                            <h4 class="text-center font_eb-garamond text-2xl text-dark-02 truncate">Call Us</h4>
+                            <div class="info text-center text-base text-dark-03 truncate">
+                                +88 01750 00 00 00<br>
+                                +88 01750 00 00 00
+                            </div>
+                        </div>
+                        <!-- content card 01 -->
+                        <div
+                            class="contacts_card grid grid-cols-1 items-center bg-[#F3F3F3] justify-center gap-3 p-10 h-[225px]">
+                            <div class="cimg flex justify-center items-center"><img src="Assets/images/email.png"
+                                    alt="contacts-img"></div>
+                            <h4 class="text-center font_eb-garamond text-2xl text-dark-02 truncate">Email Us</h4>
+                            <div class="info text-center text-base text-dark-03 truncate">
+                                info@gmail.com<br>
+                                info@gmail.com
+                            </div>
+                        </div>
+                        <!-- content card 01 -->
+                        <div
+                            class="contacts_card grid grid-cols-1 items-center bg-[#F3F3F3] justify-center gap-3 p-10 h-[225px]">
+                            <div class="cimg flex justify-center items-center"><img src="Assets/images/time.png"
+                                    alt="contacts-img"></div>
+                            <h4 class="text-center font_eb-garamond text-2xl text-dark-02 truncate">Working Hours</h4>
+                            <div class="info text-center text-base text-dark-03 truncate">
+                                Mon-Fri: 9AM to 5PM<br>
+                                Sunday: 9AM to 1 PM
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="c_img flex-1 flex justify-center items-center">
+                    <div class="imp_container grid grid-cols-1 gap-8 justify-center items-center w-full">
+                        <input type="text" placeholder="Your Name"
+                            class="input input-bordered w-full box-border bg-[#F3F3F3] text-dark-02 p-6" />
+                        <input type="text" placeholder="Your Email"
+                            class="input input-bordered w-full box-border bg-[#F3F3F3] text-dark-02 p-6" />
+                        <input type="text" placeholder="Subject"
+                            class="input input-bordered w-full box-border bg-[#F3F3F3] text-dark-02 p-6" />
+                        <textarea class="textarea textarea-bordered h-28 bg-[#F3F3F3]"
+                            placeholder="Your Message"></textarea>
+                        <button
+                            class="btn w-full border-none hover:text-dark-02 bg-dark-gold text-white text-base font-semibold">
+                            Send Message
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-[#111111] text-white text-base-content py-32">
+        <div class="footer justify-between md:container md:mx-auto p-2 ">
+            <div class="w-60 flex flex-col gap-7">
+                <div>
+                    <img src="Assets/images/logo.png" alt="logo">
+                </div>
+                <div>
+                    <p class="purpose opacity-70">There are many variations of passages of Lorem Ipsum available, but
+                        the majority
+                        have suffered alteration in some form, by injected humour.</p>
+                </div>
+            </div>
+            <nav>
+                <h6 class="footer-title text-white opacity-100 mb-7">Usefull Link</h6>
+                <a class="link link-hover opacity-70">About us</a>
+                <a class="link link-hover opacity-70">Contact</a>
+                <a class="link link-hover opacity-70">Jobs</a>
+                <a class="link link-hover opacity-70">Press kit</a>
+            </nav>
+            <nav>
+                <h6 class="footer-title text-white opacity-100 mb-7">Legal</h6>
+                <a class="link link-hover opacity-70">Terms of use</a>
+                <a class="link link-hover opacity-70">Privacy policy</a>
+                <a class="link link-hover opacity-70">Cookie policy</a>
+            </nav>
+            <form>
+                <h6 class="footer-title text-white opacity-100 mb-7">Newsletter</h6>
+                <fieldset class="form-control w-80">
+                    <p class="label">
+                        <span class=" opacity-70 mb-14">Subscribe for our latest & Articles. We Won’t Give You Spam
+                            Mails</span>
+                    </p>
+                    <div class="join">
+                        <input type="text" placeholder="Email Address"
+                            class="input text-black input-bordered join-item" />
+                        <button
+                            class="btn border-none hover:text-dark-02 bg-dark-gold text-white lg:px-6 md:px-2 p-2 text-base font-semibold">
+                            <i class="fa-regular fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </fieldset>
+            </form>
+        </div>
+    </footer>
+</body>
+
+</html>
